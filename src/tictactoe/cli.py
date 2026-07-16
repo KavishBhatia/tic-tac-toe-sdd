@@ -4,7 +4,7 @@ from tictactoe.board import is_valid_move
 def prompt_move(board, mark):
     while True:
         raw_input_value = input(
-            f"Player {mark}, choose a position (1-9), or 'q' to quit: "
+            f"Player {mark}, choose a position (1-9), or 'q' to quit:"
         )
         normalized_input = raw_input_value.strip().lower()
         if normalized_input in ("q", "quit"):
