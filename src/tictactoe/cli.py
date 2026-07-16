@@ -28,7 +28,7 @@ def prompt_move(board, mark):
 
 
 def prompt_play_again():
-    answer = input("Play again? (y/n): ").strip().lower()
+    answer = input("Play again? (y/n):").strip().lower()
     return answer in ("y", "yes")
 
 
